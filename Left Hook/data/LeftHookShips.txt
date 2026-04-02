@@ -1,0 +1,70 @@
+ship "Left Hook"
+	sprite "ship/freighter"
+	thumbnail "thumbnail/freighter"
+	attributes
+		category "Light Freighter"
+		"cost" 730000
+		"shields" 2000
+		"hull" 2000
+		"required crew" 2
+		"bunks" 7
+		"mass" 410
+		"drag" 7.6
+		"heat dissipation" .45
+		"fuel capacity" 600
+		"cargo space" 75
+		"outfit space" 400
+		"weapon capacity" 220
+		"engine capacity" 70
+		weapon
+			"blast radius" 40
+			"shield damage" 400
+			"hull damage" 200
+			"hit force" 600
+	outfits
+		
+		"nGVF-DD Fuel Cell"
+		"LP072a Battery Pack"
+		"D14-RN Shield Generator"
+		"Proton Gun"
+		"Proton Gun"
+		"Proton Gun"
+		"Proton Gun"
+		"Proton Gun"
+		"Proton Gun"
+		"Proton Gun"
+		"X2700 Ion Thruster"
+		"X2200 Ion Steering"
+		"X1100 Ion Reverse Thruster"
+		"Scram Drive"
+		
+	engine -7.5 92
+	engine 7.5 92
+	gun 16.5 -43
+		angle 90
+		parallel
+	gun 14 -29.5
+		angle 90
+		parallel
+	gun 14.5 -14.5
+		angle 90
+		parallel
+	gun 15 1
+		angle 90
+		parallel
+	gun 15 16
+		angle 90
+		parallel
+	gun 14.5 30
+		angle 90
+		parallel
+	gun 14.5 45
+		angle 90
+		parallel
+	leak "leak" 60 50
+	leak "flame" 50 80
+	explode "tiny explosion" 10
+	explode "small explosion" 30
+	explode "medium explosion" 20
+	"final explode" "final explosion small"
+	description "LEFT HOOK! It'll knock you out!!!"
